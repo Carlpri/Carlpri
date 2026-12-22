@@ -47,4 +47,4 @@ I believe in learning by building, experimenting with emerging technologies, and
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
 
 ### Development Tools & Deployment
-![Git](https://img.shields.io/badge/Git-F05032
+![Git](https://img.shields.io/badge/Git-F05032)
